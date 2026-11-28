@@ -1,6 +1,7 @@
 # sunbird client theme
 
 tints the whole discord client from one colour. it's a plugin for [sunbird](https://github.com/sunbird-tools/sunbird), adapted from equicord's clienttheme.
+<img width="2551" height="1407" alt="image" src="https://github.com/user-attachments/assets/7b30376a-b3ae-41f0-9a17-3de6f02e9714" />
 
 > [!WARNING]
 > this plugin works only on **desktop**
