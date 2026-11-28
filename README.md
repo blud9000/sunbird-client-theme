@@ -2,6 +2,9 @@
 
 tints the whole discord client from one colour. it's a plugin for [sunbird](https://github.com/sunbird-tools/sunbird), adapted from equicord's clienttheme.
 
+> [!WARNING]
+> this plugin works only on **desktop**
+
 ## install
 
 ```
