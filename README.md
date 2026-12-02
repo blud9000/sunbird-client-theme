@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/blud9000/sunbird-client-theme/main/client-them
 
 ## build
 
-the rust plugin lives in `plugins/client-theme` so it can also be dropped into the sunbird repo's `plugins` workspace.
+the rust plugin lives in `src/lib.rs` at the repo root.
 
 ```sh
 rustup target add wasm32-unknown-unknown

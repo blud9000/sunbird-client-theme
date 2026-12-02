@@ -1,13 +1,20 @@
 [workspace]
-members = ["plugins/client-theme"]
 resolver = "3"
 
-[workspace.package]
+[package]
+name    = "client-theme"
+version = "0.2.0"
 edition = "2024"
 publish = false
 
-[workspace.dependencies]
+[lib]
+crate-type = [ "cdylib" ]
+
+[dependencies]
 sunbird-sdk = { git = "https://github.com/sunbird-tools/sunbird", rev = "1bd40df1350712f381d451c4591e1aa7935d746b" }
+
+[lints]
+workspace = true
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
