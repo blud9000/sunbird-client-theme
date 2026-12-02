@@ -1,12 +1,20 @@
 # sunbird client theme
 
-tints the whole discord client from one colour. it's a plugin for [sunbird](https://github.com/sunbird-tools/sunbird), adapted from equicord's clienttheme.
+tints the whole discord client from one colour. a plugin for [sunbird](https://github.com/sunbird-tools/sunbird), adapted from equicord's clienttheme.
 <img width="2551" height="1407" alt="image" src="https://github.com/user-attachments/assets/7b30376a-b3ae-41f0-9a17-3de6f02e9714" />
 
 > [!WARNING]
 > this plugin works only on **desktop**
 
 ## install
+
+rust/wasm version, built from `plugins/client-theme`:
+
+```
+https://raw.githubusercontent.com/blud9000/sunbird-client-theme/main/client-theme.wasm
+```
+
+legacy javascript version, kept for older installs and as a fallback:
 
 ```
 https://raw.githubusercontent.com/blud9000/sunbird-client-theme/main/client-theme.js
@@ -17,12 +25,15 @@ https://raw.githubusercontent.com/blud9000/sunbird-client-theme/main/client-them
 - **client colour** hex colour for the background. defaults to `#141219`.
 - **mode** match colour, dark, or light.
 - **accent colour** hex colour for buttons and links. defaults to `#cbb7ff`.
+- **corner rounding** scales discord's corner radius. defaults to `1`.
 
 ## build
 
+the rust plugin lives in `plugins/client-theme` so it can also be dropped into the sunbird repo's `plugins` workspace.
+
 ```sh
-bun install
-bun run build
+rustup target add wasm32-unknown-unknown
+./build.sh
 ```
 
-writes `client-theme.js` to the repo root.
+writes `client-theme.wasm` to the repo root. `wasm-tools` is installed automatically if it is not already on `PATH`.
