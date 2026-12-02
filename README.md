@@ -1,16 +1,18 @@
 # sunbird client theme
 
 tints the whole discord client from one colour. a plugin for [sunbird](https://github.com/sunbird-tools/sunbird), adapted from equicord's clienttheme.
-<img width="2551" height="1407" alt="image" src="https://github.com/user-attachments/assets/7b30376a-b3ae-41f0-9a17-3de6f02e9714" />
-<img width="2559" height="1412" alt="image" src="https://github.com/user-attachments/assets/da5d4f39-cd8d-4d2e-a48e-156f01536085" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b30376a-b3ae-41f0-9a17-3de6f02e9714" width="49%">
+  <img src="https://github.com/user-attachments/assets/da5d4f39-cd8d-4d2e-a48e-156f01536085" width="49%">
+</p>
 
 > [!WARNING]
 > this plugin works only on **desktop**
 
 ## install
 
-rust/wasm version, built from `plugins/client-theme`:
+rust/wasm version:
 
 ```
 https://raw.githubusercontent.com/blud9000/sunbird-client-theme/main/client-theme.wasm
